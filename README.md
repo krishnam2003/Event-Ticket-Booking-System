@@ -232,7 +232,7 @@ All 60 automated tests and live browser E2E checks passed after final code edits
 
 ### AI Tools Used
 - **Antigravity (powered by Gemini):** Used as an interactive pair-programming, architecture, TDD, debugging, and documentation assistant throughout the development of this project.
-- Complete, unedited raw session logs exported from Antigravity are preserved in [`prompts/`](prompts/).
+
 
 ### How AI Was Used
 1. **Architecture & Database Design:** Collaborated with Gemini to structure the monorepo (`backend/`, `frontend/`, `docs/`, `prompts/`, `screenshots/`), normalize the Prisma schema (`User`, `Event`, `Booking`), and design database-level `CHECK` constraints (`0 <= available_seats <= total_seats`).
@@ -242,4 +242,4 @@ All 60 automated tests and live browser E2E checks passed after final code edits
 5. **Debugging & Fixes:** AI helped identify and fix real issues surfaced during builds and live browser audits, including missing `vite-env.d.ts` type declarations for `import.meta.env`, a missing `/favicon.svg` `<link>` causing a browser `404` on `/favicon.ico`, and ambiguous Testing Library text matchers when toast text overlapped page headings.
 
 ### Reflection on AI Impact
-Using an AI coding assistant significantly accelerated boilerplate setup, multi-layer TypeScript plumbing, and exhaustive edge-case test generation. The highest-leverage lesson was maintaining strict verification discipline: treating AI-generated code as untrusted until proven by Red-Green-Refactor Jest suites, TypeScript strict compilation, ESLint, live PostgreSQL concurrency runs, and actual browser inspection. Every architectural decision, security boundary (server-side price calculation, user booking isolation, RBAC enforcement), and database invariant was explicitly verified against running systems.
+Using an AI coding assistant significantly accelerated boilerplate setup, multi-layer TypeScript plumbing, and exhaustive edge-case test generation.
